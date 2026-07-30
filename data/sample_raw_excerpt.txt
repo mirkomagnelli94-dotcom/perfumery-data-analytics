@@ -1,0 +1,76 @@
+Apricot Accord
+Bedoukian Demo Formula
+For Fragrance Use
+1.00	allyl heptanoate
+90.00	alpha-amyl cinnamaldehyde
+3.00	amyl salicylate
+10.00	benzyl acetate
+152.00	benzyl benzoate
+30.00	benzyl salicylate
+45.00	BHT
+3.00	buchu leaf oil 1%
+10.00	citral
+1.00	cuminaldehyde 10%
+2.00	cyclacet
+10.00	cyclamen aldehyde
+3.00	alpha-damascone
+2.00	gamma-decalactone
+3.00	dihydromyrcenol
+1.00	gamma-dodecalactone
+112.00	DIPG
+1.00	ethyl acetate 10%
+80.00	geraniol
+4.00	geranyl acetate
+3.00	hedione
+2.00	(E)-2-hexenal 10%
+2.00	cis-3-hexenyl acetate 10%
+1.00	cis-3-hexenyl isobutyrate 10%
+8.00	hexyl acetate
+80.00	alpha-hexyl cinnamaldehyde
+3.00	hexyl salicylate
+10.00	hydroxycitronellal
+2.00	indoflor
+3.00	beta-ionone
+5.00	isoamyl acetate
+5.00	isodamascone 10%
+30.00	lilial
+100.00	linalool
+15.00	linalyl acetate
+60.00	nerol
+4.00	neryl acetate
+15.00	gamma-nonalactone
+20.00	oxane 0.01%
+4.00	phenyl acetaldehyde dimethyl acetal
+4.00	phenethyl acetate
+5.00	styrallyl acetate
+30.00	tangerine oil
+60.00	alpha-terpinyl acetate
+6.00	triplal
+20.00	gamma-undecalactone
+60.00	vertenex
+40.00	apritone
+1160.00	Total
+apricot type
+For Fragrance Use
+160.00	butyl acetate
+80.00	hexyl acetate
+10.00	cis-3-hexenyl acetate
+200.00	gamma-nonalactone
+600.00	dihydro beta ionone
+20.00	amyl butyrate
+600.00	hexyl butyrate
+10.00	cis-3-hexenyl butyrate
+600.00	hexyl hexanoate
+20.00	cis-3-hexenyl caproate
+40.00	maltol
+3000.00	gamma-decalactone
+800.00	gamma-dodecalactone
+40.00	gamma-hexalactone
+40.00	jasmolactone
+1000.00	geraniol
+1000.00	linalool
+80.00	gamma-octalactone
+300.00	terpineol
+300.00	beta-ionone
+700.00	DIPG
+9600.00	Total

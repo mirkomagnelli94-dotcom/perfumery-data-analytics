@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Local data (raw source text, full CSV exports) — keep only the sample excerpt tracked
+data/*.csv
+!data/sample_raw_excerpt.txt
+
+# Power BI local cache/backup files
+*.pbix.bak
